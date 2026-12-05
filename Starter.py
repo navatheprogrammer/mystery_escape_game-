@@ -20,7 +20,6 @@ def play_room():
         print("3. Look at the window")
 
         choice = input("Choose 1, 2, or 3: ")
-
         if choice == "1":
             if has_key:
                 print()
