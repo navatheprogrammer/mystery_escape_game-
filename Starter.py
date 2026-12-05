@@ -13,7 +13,7 @@ def play_room():
 
     while True:
         print()
-        print("What do you want to do?")
+        print("What are you doing nex?")
         print("do not choose 1 yet")
         print("1. Check the door")
         print("2. Look under the table")
