@@ -48,7 +48,7 @@ def play_room():
 
         else:
             print()
-            print("Game over! you escaped!")
+            print("Game over! grate job!")
             return
 
 
