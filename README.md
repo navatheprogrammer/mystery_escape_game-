@@ -1,7 +1,7 @@
 # mystery_escape_game
 
 ## Discription
-This is a small project for a game to escape the mystery you have 3 options to choose from 1,2,3 1 says  Check the door, 2 says  Check the door, and 3 says Look at the window choose an option
+This is a small project for a game to escape the mystery you have 3 options to choose from 1,2,3 1 says  Check the door, 2 says  Check the door, and 3 says Look at the window choose an option. make sure to look at the hint.
 
 
 ## How the Project Works
